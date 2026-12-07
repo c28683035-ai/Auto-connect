@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Connect</string>
+    <string name="accessibility_desc">Lets Auto Connect tap WiFi, Mobile Data, and Hotspot switches on your behalf to keep them on.</string>
+</resources>
